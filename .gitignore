@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.zip
+*.tar
+*.tar.gz
+.env
+*.env
+secrets/
+vendor/
+node_modules/
+coverage/
+.phpunit.result.cache
+.wordpress-org/
+build/
+dist/
